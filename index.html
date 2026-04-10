@@ -1,97 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>AZÉRAH Jewellery</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <style>
-    body {
-      margin: 0;
-      font-family: 'Georgia', serif;
-      background-color: #F7E7CE;
-      color: #333;
-    }
-
-    header {
-      background: #800020;
-      color: #F7E7CE;
-      padding: 15px;
-      text-align: center;
-      font-size: 24px;
-      letter-spacing: 2px;
-    }
-
-    .hero {
-      text-align: center;
-      padding: 60px 20px;
-      background: linear-gradient(to bottom, #800020, #a8324a);
-      color: white;
-    }
-
-    .hero button {
-      padding: 10px 20px;
-      border: none;
-      background: gold;
-      cursor: pointer;
-      margin-top: 15px;
-    }
-
-    .products {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 15px;
-      padding: 20px;
-    }
-
-    .card {
-      background: white;
-      padding: 10px;
-      border-radius: 10px;
-      text-align: center;
-    }
-
-    .card img {
-      width: 100%;
-      border-radius: 10px;
-    }
-
-    footer {
-      text-align: center;
-      padding: 20px;
-      background: #800020;
-      color: white;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AZÉRAH | Premium Anti-Tarnish Jewellery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
-<header>AZÉRAH</header>
+    <nav>
+        <div class="logo">AZÉRAH</div>
+        <ul class="nav-links">
+            <li><a href="#">Collections</a></li>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
 
-<section class="hero">
-  <h1>Timeless Elegance</h1>
-  <p>Crafted for You</p>
-  <button>Shop Now</button>
-</section>
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Timeless Radiance</h1>
+            <p>Exquisite Anti-Tarnish Jewellery Designed to Never Fade.</p>
+            <a href="#shop" class="btn-gold">Explore Collection</a>
+        </div>
+    </header>
 
-<section class="products">
-  <div class="card">
-    <img src="https://via.placeholder.com/150">
-    <p>Gold Necklace</p>
-    <p>₹499</p>
-  </div>
+    <section id="shop" class="products">
+        <h2 class="section-title">The Signature Series</h2>
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="your-image-url-here.jpg" alt="Anti-Tarnish Gold Necklace">
+                </div>
+                <h3>Eternal Gold Necklace</h3>
+                <p class="price">₹1,299</p>
+                <button class="add-to-cart">Add to Bag</button>
+            </div>
 
-  <div class="card">
-    <img src="https://via.placeholder.com/150">
-    <p>Elegant Ring</p>
-    <p>₹299</p>
-  </div>
-</section>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="your-image-url-here.jpg" alt="Anti-Tarnish Ring">
+                </div>
+                <h3>Midnight Serenade Ring</h3>
+                <p class="price">₹899</p>
+                <button class="add-to-cart">Add to Bag</button>
+            </div>
 
-<footer>
-  Follow us on Instagram @azerah ✨
-</footer>
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="your-image-url-here.jpg" alt="Anti-Tarnish Bracelet">
+                </div>
+                <h3>Classic Hera Bracelet</h3>
+                <p class="price">₹1,499</p>
+                <button class="add-to-cart">Add to Bag</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AZÉRAH Jewellery. Follow us @azerah ✨</p>
+    </footer>
 
 </body>
 </html>
