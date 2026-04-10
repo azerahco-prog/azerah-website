@@ -3,238 +3,221 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AZÉRAH | Premium Anti-Tarnish Jewellery</title>
-    <link rel="stylesheet" href="style.css">
+    <title>AZÉRAH | Luxury Anti-Tarnish Jewellery</title>
+    
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* All your styling is now right here */
+        :root {
+            --dark-plum: #2D0B19;
+            --deep-plum: #1E0711;
+            --gold: #C5A059;
+            --soft-gold: #E8D2A6;
+            --white-ivory: #F9F3F4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--dark-plum);
+            color: var(--white-ivory);
+            font-family: 'Playfair Display', serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 5%;
+            background: var(--deep-plum);
+            border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+        }
+
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            letter-spacing: 5px;
+            color: var(--gold);
+            text-transform: uppercase;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(45, 11, 25, 0.7), rgba(45, 11, 25, 0.7)), 
+                        url('https://images.unsplash.com/photo-1611085583191-a3b130a8b19a?auto=format&fit=crop&w=1500&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            font-family: 'Cinzel', serif;
+            margin-bottom: 10px;
+            color: var(--soft-gold);
+        }
+
+        .hero p {
+            font-style: italic;
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+        }
+
+        .btn-gold {
+            display: inline-block;
+            padding: 12px 30px;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.4s;
+        }
+
+        .btn-gold:hover {
+            background: var(--gold);
+            color: var(--deep-plum);
+        }
+
+        /* Anti-Tarnish Section */
+        .products {
+            padding: 4rem 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            font-family: 'Cinzel', serif;
+            margin-bottom: 3rem;
+            color: var(--gold);
+            letter-spacing: 2px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: var(--deep-plum);
+            padding: 15px;
+            text-align: center;
+            border: 1px solid rgba(197, 160, 89, 0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: var(--gold);
+        }
+
+        .card img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            margin-bottom: 15px;
+            filter: brightness(0.9);
+        }
+
+        .card h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+            color: var(--soft-gold);
+        }
+
+        .price {
+            font-size: 1rem;
+            color: var(--white-ivory);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .badge {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--gold);
+            border: 1px solid var(--gold);
+            padding: 2px 8px;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        footer {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: var(--deep-plum);
+            color: var(--gold);
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+    </style>
 </head>
 <body>
 
     <nav>
         <div class="logo">AZÉRAH</div>
-        <ul class="nav-links">
-            <li><a href="#">Collections</a></li>
-            <li><a href="#">Our Story</a></li>
-            <li><a href="#">Contact</a></li>
-        </ul>
     </nav>
 
     <header class="hero">
         <div class="hero-content">
             <h1>Timeless Radiance</h1>
-            <p>Exquisite Anti-Tarnish Jewellery Designed to Never Fade.</p>
-            <a href="#shop" class="btn-gold">Explore Collection</a>
+            <p>Premium Anti-Tarnish Jewellery Crafted for Eternity.</p>
+            <a href="#collection" class="btn-gold">Shop the Collection</a>
         </div>
     </header>
 
-    <section id="shop" class="products">
-        <h2 class="section-title">The Signature Series</h2>
-        <div class="product-grid">
+    <section id="collection" class="products">
+        <h2 class="section-title">Anti-Tarnish Essentials</h2>
+        <div class="grid">
             
-            <div class="product-card">
-                <div class="img-container">
-                    <img src="your-image-url-here.jpg" alt="Anti-Tarnish Gold Necklace">
-                </div>
-                <h3>Eternal Gold Necklace</h3>
-                <p class="price">₹1,299</p>
-                <button class="add-to-cart">Add to Bag</button>
+            <div class="card">
+                <span class="badge">Water Resistant</span>
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=80" alt="Gold Necklace">
+                <h3>Eternal Gold Link</h3>
+                <span class="price">₹1,299</span>
+                <a href="#" class="btn-gold" style="font-size: 0.7rem; padding: 8px 15px;">Add to Bag</a>
             </div>
 
-            <div class="product-card">
-                <div class="img-container">
-                    <img src="your-image-url-here.jpg" alt="Anti-Tarnish Ring">
-                </div>
-                <h3>Midnight Serenade Ring</h3>
-                <p class="price">₹899</p>
-                <button class="add-to-cart">Add to Bag</button>
+            <div class="card">
+                <span class="badge">No-Fade Finish</span>
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=600&q=80" alt="Gold Ring">
+                <h3>Royal Solitaire Ring</h3>
+                <span class="price">₹899</span>
+                <a href="#" class="btn-gold" style="font-size: 0.7rem; padding: 8px 15px;">Add to Bag</a>
             </div>
 
-            <div class="product-card">
-                <div class="img-container">
-                    <img src="your-image-url-here.jpg" alt="Anti-Tarnish Bracelet">
-                </div>
-                <h3>Classic Hera Bracelet</h3>
-                <p class="price">₹1,499</p>
-                <button class="add-to-cart">Add to Bag</button>
+            <div class="card">
+                <span class="badge">Skin Friendly</span>
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=600&q=80" alt="Gold Bracelet">
+                <h3>Hera Cuff Bracelet</h3>
+                <span class="price">₹1,150</span>
+                <a href="#" class="btn-gold" style="font-size: 0.7rem; padding: 8px 15px;">Add to Bag</a>
             </div>
 
         </div>
     </section>
 
     <footer>
-        <p>&copy; 2026 AZÉRAH Jewellery. Follow us @azerah ✨</p>
+        <p>AZÉRAH JEWELLERY &copy; 2026</p>
+        <p style="margin-top: 10px; opacity: 0.7;">High-Quality 18K Gold Plated • Anti-Tarnish • Hypoallergenic</p>
     </footer>
 
 </body>
 </html>
-/* Variables for consistency */
-:root {
-    --dark-plum: #2D0B19;
-    --deep-plum: #1E0711;
-    --gold: #C5A059;
-    --soft-gold: #E8D2A6;
-    --white-ivory: #F9F3F4;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    background-color: var(--dark-plum);
-    color: var(--white-ivory);
-    font-family: 'Playfair Display', serif;
-    line-height: 1.6;
-}
-
-/* Navigation */
-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 2rem 10%;
-    background: var(--deep-plum);
-}
-
-.logo {
-    font-family: 'Cinzel', serif;
-    font-size: 1.8rem;
-    letter-spacing: 4px;
-    color: var(--gold);
-}
-
-.nav-links {
-    list-style: none;
-    display: flex;
-    gap: 30px;
-}
-
-.nav-links a {
-    text-decoration: none;
-    color: var(--white-ivory);
-    font-size: 0.9rem;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    transition: 0.3s;
-}
-
-.nav-links a:hover {
-    color: var(--gold);
-}
-
-/* Hero Section */
-.hero {
-    height: 80vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    background: linear-gradient(rgba(45, 11, 25, 0.6), rgba(45, 11, 25, 0.6)), 
-                url('https://images.unsplash.com/photo-1515562141207-7a18b5ce7142?auto=format&fit=crop&w=1500&q=80'); /* Luxury jewelry placeholder */
-    background-size: cover;
-    background-position: center;
-}
-
-.hero h1 {
-    font-size: 4rem;
-    font-family: 'Cinzel', serif;
-    margin-bottom: 1rem;
-    color: var(--soft-gold);
-}
-
-.btn-gold {
-    display: inline-block;
-    padding: 12px 35px;
-    border: 1px solid var(--gold);
-    color: var(--gold);
-    text-decoration: none;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    margin-top: 20px;
-    transition: 0.4s;
-}
-
-.btn-gold:hover {
-    background: var(--gold);
-    color: var(--deep-plum);
-}
-
-/* Products Section */
-.products {
-    padding: 5rem 10%;
-}
-
-.section-title {
-    text-align: center;
-    font-size: 2.5rem;
-    margin-bottom: 3rem;
-    color: var(--gold);
-}
-
-.product-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 40px;
-}
-
-.product-card {
-    background: var(--deep-plum);
-    padding: 20px;
-    text-align: center;
-    border: 1px solid transparent;
-    transition: 0.3s;
-}
-
-.product-card:hover {
-    border-color: var(--gold);
-    transform: translateY(-5px);
-}
-
-.img-container {
-    width: 100%;
-    height: 300px;
-    background: #3B0A1C; /* Slightly lighter plum for contrast */
-    margin-bottom: 15px;
-    overflow: hidden;
-}
-
-.img-container img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: 0.5s;
-}
-
-.product-card:hover img {
-    transform: scale(1.05);
-}
-
-.price {
-    color: var(--soft-gold);
-    font-weight: bold;
-    margin: 10px 0;
-}
-
-.add-to-cart {
-    background: transparent;
-    color: var(--white-ivory);
-    border: 1px solid var(--white-ivory);
-    padding: 8px 20px;
-    cursor: pointer;
-    font-family: 'Playfair Display', serif;
-    transition: 0.3s;
-}
-
-.add-to-cart:hover {
-    background: var(--white-ivory);
-    color: var(--deep-plum);
-}
-
-footer {
-    text-align: center;
-    padding: 3rem;
-    background: var(--deep-plum);
-    font-size: 0.8rem;
-    color: var(--gold);
-}
