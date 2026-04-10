@@ -1,55 +1,97 @@
-Create a clean, aesthetic jewellery website using React and Tailwind CSS.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AZÉRAH Jewellery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-Brand Name: AZÉRAH
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background-color: #F7E7CE;
+      color: #333;
+    }
 
-Theme:
-- Vintage luxury aesthetic
-- Color palette: Burgundy (#800020), Champagne (#F7E7CE), soft beige, and gold accents
-- Elegant, minimal, and premium look
+    header {
+      background: #800020;
+      color: #F7E7CE;
+      padding: 15px;
+      text-align: center;
+      font-size: 24px;
+      letter-spacing: 2px;
+    }
 
-Design Requirements:
-- Smooth scrolling and mobile-friendly (important)
-- Soft animations (fade in, hover effects)
-- Clean layout so customers can easily browse products
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(to bottom, #800020, #a8324a);
+      color: white;
+    }
 
-Sections:
-1. Navbar
-   - Logo (AZÉRAH)
-   - Home, Collections, About, Contact
+    .hero button {
+      padding: 10px 20px;
+      border: none;
+      background: gold;
+      cursor: pointer;
+      margin-top: 15px;
+    }
 
-2. Hero Section
-   - Big elegant heading (e.g., "Timeless Elegance, Crafted for You")
-   - Subheading
-   - “Shop Now” button
-   - Background in burgundy gradient or soft luxury texture
+    .products {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      padding: 20px;
+    }
 
-3. Product Section (VERY IMPORTANT)
-   - Grid layout (2 columns on mobile, 3–4 on larger screens)
-   - Each product card should include:
-     - Image
-     - Product name
-     - Price
-     - “View Details” or “Buy Now” button
-   - Cards should have soft shadows and hover zoom effect
+    .card {
+      background: white;
+      padding: 10px;
+      border-radius: 10px;
+      text-align: center;
+    }
 
-4. Featured Collection
-   - Highlight best-selling jewellery
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
 
-5. About Section
-   - Short brand story (luxury, elegance, handcrafted feel)
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #800020;
+      color: white;
+    }
+  </style>
+</head>
 
-6. Contact Section
-   - Instagram link
-   - WhatsApp button
-   - Simple contact form
+<body>
 
-7. Footer
-   - Minimal and elegant
+<header>AZÉRAH</header>
 
-Extra:
-- Use classy fonts (serif for headings, clean sans-serif for text)
-- Add subtle gold accents
-- Keep spacing clean and not crowded
-- Make everything look premium and aesthetic
+<section class="hero">
+  <h1>Timeless Elegance</h1>
+  <p>Crafted for You</p>
+  <button>Shop Now</button>
+</section>
 
-Make sure the code is complete and ready to use.
+<section class="products">
+  <div class="card">
+    <img src="https://via.placeholder.com/150">
+    <p>Gold Necklace</p>
+    <p>₹499</p>
+  </div>
+
+  <div class="card">
+    <img src="https://via.placeholder.com/150">
+    <p>Elegant Ring</p>
+    <p>₹299</p>
+  </div>
+</section>
+
+<footer>
+  Follow us on Instagram @azerah ✨
+</footer>
+
+</body>
+</html>
