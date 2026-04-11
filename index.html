@@ -15,20 +15,9 @@
             --text-light: #F9F3F4;
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: var(--plum-bg); color: var(--text-light); font-family: 'Playfair Display', serif; line-height: 1.6; }
 
-        body {
-            background-color: var(--plum-bg);
-            color: var(--text-light);
-            font-family: 'Playfair Display', serif;
-            line-height: 1.6;
-        }
-
-        /* Top Announcement Bar (Like Bold Petals) */
         .announcement-bar {
             background-color: var(--gold-accent);
             color: var(--deep-plum);
@@ -40,7 +29,6 @@
             text-transform: uppercase;
         }
 
-        /* Header Navigation */
         header {
             background-color: var(--deep-plum);
             padding: 20px 5%;
@@ -53,28 +41,12 @@
             border-bottom: 1px solid rgba(197, 160, 89, 0.2);
         }
 
-        .logo {
-            font-family: 'Cinzel', serif;
-            font-size: 2rem;
-            color: var(--gold-accent);
-            text-decoration: none;
-            letter-spacing: 4px;
-        }
+        .logo { font-family: 'Cinzel', serif; font-size: 2rem; color: var(--gold-accent); text-decoration: none; letter-spacing: 4px; }
 
-        .nav-menu a {
-            color: var(--text-light);
-            text-decoration: none;
-            margin-left: 25px;
-            text-transform: uppercase;
-            font-size: 0.85rem;
-            letter-spacing: 1.5px;
-        }
-
-        /* Bold Petals Style Hero Slider/Banner */
         .hero-banner {
             width: 100%;
-            height: 80vh;
-            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://via.placeholder.com/1920x1080'); /* Replace with your main high-res jewelry image */
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('43764.jpg'); /* Using your Celestial ring as hero */
             background-size: cover;
             background-position: center;
             display: flex;
@@ -83,82 +55,27 @@
             text-align: center;
         }
 
-        .hero-text h1 {
-            font-family: 'Cinzel', serif;
-            font-size: 4rem;
-            margin-bottom: 20px;
-            color: var(--gold-accent);
-        }
+        .hero-text h1 { font-family: 'Cinzel', serif; font-size: 3.5rem; color: var(--gold-accent); }
 
-        /* Category Circles (Iconic Bold Petals Feature) */
-        .categories {
-            padding: 40px 5%;
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            overflow-x: auto;
-        }
-
-        .cat-item {
-            text-align: center;
-            min-width: 100px;
-        }
-
-        .cat-circle {
-            width: 100px;
-            height: 100px;
-            border-radius: 50%;
-            background: var(--deep-plum);
-            border: 2px solid var(--gold-accent);
-            margin-bottom: 10px;
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .cat-circle img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .cat-item p {
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        /* Product Grid Section */
-        .section-padding {
-            padding: 60px 5%;
-        }
-
-        .section-title {
-            font-family: 'Cinzel', serif;
-            text-align: center;
-            font-size: 2.2rem;
-            margin-bottom: 40px;
-            color: var(--gold-accent);
-        }
+        /* Rings Section */
+        .section-padding { padding: 60px 5%; }
+        .section-title { font-family: 'Cinzel', serif; text-align: center; font-size: 2.2rem; margin-bottom: 40px; color: var(--gold-accent); }
 
         .product-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
             gap: 25px;
         }
 
         .product-card {
             background-color: var(--deep-plum);
-            padding: 0 0 20px 0;
             text-align: center;
             transition: 0.3s;
-            position: relative;
+            border: 1px solid rgba(197, 160, 89, 0.1);
+            padding-bottom: 20px;
         }
 
-        .product-card:hover {
-            transform: translateY(-5px);
-        }
+        .product-card:hover { transform: translateY(-5px); border-color: var(--gold-accent); }
 
         .product-img {
             width: 100%;
@@ -167,18 +84,12 @@
             margin-bottom: 15px;
         }
 
-        .product-card h3 {
-            font-family: 'Cinzel', serif;
-            font-size: 1rem;
-            margin-bottom: 8px;
-            color: var(--text-light);
-        }
+        .product-card h3 { font-family: 'Cinzel', serif; font-size: 0.9rem; margin: 10px 5px; color: var(--text-light); min-height: 40px; }
+        .price { color: var(--gold-accent); font-weight: bold; font-size: 1.1rem; margin-bottom: 15px; display: block; }
 
-        /* Hidden Price/Cart as requested, but keeping the "Luxury Enquire" vibe */
-        .btn-view {
+        .btn-buy {
             display: inline-block;
-            margin-top: 10px;
-            padding: 10px 25px;
+            padding: 10px 20px;
             border: 1px solid var(--gold-accent);
             color: var(--gold-accent);
             text-decoration: none;
@@ -188,109 +99,92 @@
             transition: 0.3s;
         }
 
-        .btn-view:hover {
-            background: var(--gold-accent);
-            color: var(--deep-plum);
-        }
+        .btn-buy:hover { background: var(--gold-accent); color: var(--deep-plum); }
 
-        footer {
-            background: var(--deep-plum);
-            padding: 50px 5%;
-            text-align: center;
-            border-top: 1px solid rgba(197, 160, 89, 0.2);
-        }
-
-        .footer-logo {
-            font-family: 'Cinzel', serif;
-            font-size: 1.5rem;
-            color: var(--gold-accent);
-            margin-bottom: 20px;
-        }
-
-        /* Mobile Adjustments */
-        @media (max-width: 768px) {
-            .hero-text h1 { font-size: 2.5rem; }
-            .nav-menu { display: none; } /* Simplified for mobile */
-        }
+        footer { background: var(--deep-plum); padding: 40px 5%; text-align: center; border-top: 1px solid rgba(197, 160, 89, 0.2); }
     </style>
 </head>
 <body>
 
-    <div class="announcement-bar">
-        Free Shipping on all Anti-Tarnish Collections ✨
-    </div>
+    <div class="announcement-bar">New Ring Collection — All at ₹99 ✨</div>
 
     <header>
         <a href="#" class="logo">AZÉRAH</a>
-        <div class="nav-menu">
-            <a href="#">Necklaces</a>
-            <a href="#">Rings</a>
-            <a href="#">Bracelets</a>
-            <a href="#">About</a>
-        </div>
     </header>
 
     <div class="hero-banner">
         <div class="hero-text">
-            <h1>AZÉRAH</h1>
-            <p>Elegance That Never Tarnish</p>
+            <h1>The Ring Gallery</h1>
+            <p>Everyday Luxury for ₹99</p>
         </div>
     </div>
 
-    <div class="categories">
-        <div class="cat-item">
-            <div class="cat-circle"><img src="https://via.placeholder.com/100" alt="Necklaces"></div>
-            <p>Necklaces</p>
-        </div>
-        <div class="cat-item">
-            <div class="cat-circle"><img src="https://via.placeholder.com/100" alt="Rings"></div>
-            <p>Rings</p>
-        </div>
-        <div class="cat-item">
-            <div class="cat-circle"><img src="https://via.placeholder.com/100" alt="Earrings"></div>
-            <p>Earrings</p>
-        </div>
-        <div class="cat-item">
-            <div class="cat-circle"><img src="https://via.placeholder.com/100" alt="Bracelets"></div>
-            <p>Bracelets</p>
-        </div>
-    </div>
-
-    <section class="section-padding">
-        <h2 class="section-title">New Arrivals</h2>
+    <section id="rings" class="section-padding">
+        <h2 class="section-title">Our Rings</h2>
         <div class="product-grid">
             
             <div class="product-card">
-                <img src="https://via.placeholder.com/400" alt="Product" class="product-img">
-                <h3>The Hera Gold Link</h3>
-                <a href="#" class="btn-view">Enquire Now</a>
+                <img src="43763.jpg" alt="Sunflower Ring" class="product-img">
+                <h3>Sunflower Bloom Band</h3>
+                <span class="price">₹99</span>
+                <a href="https://wa.me/91YOURNUMBER" class="btn-buy">Buy Now</a>
             </div>
 
             <div class="product-card">
-                <img src="https://via.placeholder.com/400" alt="Product" class="product-img">
-                <h3>Midnight Solitaire</h3>
-                <a href="#" class="btn-view">Enquire Now</a>
+                <img src="43764.jpg" alt="Celestial Ring" class="product-img">
+                <h3>Celestial Moon & Star</h3>
+                <span class="price">₹99</span>
+                <a href="https://wa.me/91YOURNUMBER" class="btn-buy">Buy Now</a>
             </div>
 
             <div class="product-card">
-                <img src="https://via.placeholder.com/400" alt="Product" class="product-img">
-                <h3>Infinity Cuff</h3>
-                <a href="#" class="btn-view">Enquire Now</a>
+                <img src="43765.jpg" alt="Heart Ring" class="product-img">
+                <h3>Infinite Hearts Band</h3>
+                <span class="price">₹99</span>
+                <a href="https://wa.me/91YOURNUMBER" class="btn-buy">Buy Now</a>
             </div>
 
             <div class="product-card">
-                <img src="https://via.placeholder.com/400" alt="Product" class="product-img">
-                <h3>Ethereal Hoops</h3>
-                <a href="#" class="btn-view">Enquire Now</a>
+                <img src="43762.jpg" alt="Textured Band" class="product-img">
+                <h3>Golden Bark Texture</h3>
+                <span class="price">₹99</span>
+                <a href="https://wa.me/91YOURNUMBER" class="btn-buy">Buy Now</a>
+            </div>
+
+            <div class="product-card">
+                <img src="43761.jpg" alt="Floral Ring" class="product-img">
+                <h3>Petal Row Eternity</h3>
+                <span class="price">₹99</span>
+                <a href="https://wa.me/91YOURNUMBER" class="btn-buy">Buy Now</a>
+            </div>
+
+            <div class="product-card">
+                <img src="43759.jpg" alt="Oval Ring" class="product-img">
+                <h3>Modernist Oval Frame</h3>
+                <span class="price">₹99</span>
+                <a href="https://wa.me/91YOURNUMBER" class="btn-buy">Buy Now</a>
+            </div>
+
+            <div class="product-card">
+                <img src="43758.jpg" alt="Cross Ring" class="product-img">
+                <h3>The X-Link Minimalist</h3>
+                <span class="price">₹99</span>
+                <a href="https://wa.me/91YOURNUMBER" class="btn-buy">Buy Now</a>
+            </div>
+
+            <div class="product-card">
+                <img src="43757.jpg" alt="Leaf Ring" class="product-img">
+                <h3>Tropical Leaf Wrap</h3>
+                <span class="price">₹99</span>
+                <a href="https://wa.me/91YOURNUMBER" class="btn-buy">Buy Now</a>
             </div>
 
         </div>
     </section>
 
     <footer>
-        <div class="footer-logo">AZÉRAH</div>
-        <p>Premium 18K Gold Plated Jewellery</p>
-        <p style="font-size: 0.7rem; margin-top: 20px; opacity: 0.6;">© 2026 AZÉRAH JEWELLERY. Built for Timeless Beauty.</p>
+        <div class="logo" style="font-size: 1.5rem;">AZÉRAH</div>
+        <p>Premium Anti-Tarnish Jewellery</p>
     </footer>
 
 </body>
