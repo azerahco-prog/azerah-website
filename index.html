@@ -4,419 +4,236 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AZÉRAH | Elevated Aura</title>
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-
     <style>
-        /* --- CSS VARIABLES & RESET --- */
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@200;400;600&display=swap');
+
         :root {
-            --color-black: #050505;
-            --color-dark: #0f0f0f;
-            --color-burgundy: #2a0404;
-            --color-gold: #D4AF37;
-            --color-gold-light: #F3E5AB;
-            --color-white: #ffffff;
-            --color-grey: #888888;
-            
-            --font-heading: 'Cormorant Garamond', serif;
-            --font-body: 'Montserrat', sans-serif;
-            
-            --transition: all 0.4s ease;
+            --luxury-gold: #D4AF37;
+            --deep-burgundy: #2D0A0E; /* Matches your logo background */
+            --off-white: #fdfdfd;
+            --text-gold: #c5a059;
         }
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            background-color: var(--color-black);
-            color: var(--color-white);
-            font-family: var(--font-body);
-            line-height: 1.6;
+        body { 
+            font-family: 'Montserrat', sans-serif; 
+            margin: 0; 
+            background: #fff; 
+            color: #1a1a1a; 
             overflow-x: hidden;
         }
 
-        a { text-decoration: none; color: inherit; }
-        ul { list-style: none; }
-        img { width: 100%; display: block; }
+        /* Announcement Bar */
+        .promo-bar {
+            background: var(--deep-burgundy);
+            color: var(--luxury-gold);
+            padding: 10px;
+            font-size: 0.7rem;
+            text-align: center;
+            letter-spacing: 2px;
+            font-weight: 600;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
 
-        /* --- TYPOGRAPHY --- */
-        h1, h2, h3, h4 {
-            font-family: var(--font-heading);
+        /* Luxury Header */
+        header {
+            padding: 20px;
+            text-align: center;
+            background: var(--deep-burgundy); /* Matching your logo background */
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .brand-logo {
+            max-width: 220px; /* Adjust based on your image size */
+            height: auto;
+        }
+
+        /* Hero / Collection Banner */
+        .hero {
+            background: var(--deep-burgundy);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+            border-bottom: 5px solid var(--luxury-gold);
+        }
+
+        .hero h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.2rem;
+            letter-spacing: 5px;
+            margin: 0;
+            color: var(--luxury-gold);
+        }
+
+        .hero p {
+            font-size: 0.9rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-top: 10px;
+            opacity: 0.8;
+        }
+
+        /* Trust Points (The "Our Ethos" Section) */
+        .ethos {
+            display: flex;
+            justify-content: space-around;
+            background: var(--off-white);
+            padding: 30px 10px;
+            text-align: center;
+            font-size: 0.65rem;
+            letter-spacing: 1px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .ethos-item strong {
+            display: block;
+            color: var(--deep-burgundy);
+            font-size: 0.75rem;
+            margin-bottom: 5px;
+        }
+
+        /* Product Grid */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 15px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .product-card {
+            background: #fff;
+            transition: 0.3s;
+        }
+
+        .img-container {
+            position: relative;
+            overflow: hidden;
+            background: #f9f9f9;
+        }
+
+        .product-card img {
+            width: 100%;
+            aspect-ratio: 1/1;
+            object-fit: cover;
+            display: block;
+        }
+
+        .badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: var(--luxury-gold);
+            color: var(--deep-burgundy);
+            padding: 4px 12px;
+            font-size: 0.6rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .product-info {
+            padding: 15px 0;
+        }
+
+        .product-info h3 {
+            font-size: 0.85rem;
+            margin: 0;
             font-weight: 400;
             letter-spacing: 1px;
         }
 
-        .text-gold { color: var(--color-gold); }
-        .text-center { text-align: center; }
-        .uppercase { text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; }
-
-        /* --- BUTTONS --- */
-        .btn {
-            display: inline-block;
-            padding: 12px 35px;
-            border: 1px solid var(--color-gold);
-            color: var(--color-gold);
-            font-family: var(--font-body);
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            font-size: 0.8rem;
-            transition: var(--transition);
-            cursor: pointer;
-            background: transparent;
-        }
-
-        .btn:hover {
-            background: var(--color-gold);
-            color: var(--color-black);
-        }
-
-        .btn-filled {
-            background: var(--color-gold);
-            color: var(--color-black);
-        }
-
-        .btn-filled:hover {
-            background: var(--color-white);
-            border-color: var(--color-white);
-        }
-
-        /* --- HEADER --- */
-        header {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            padding: 20px 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            z-index: 1000;
-            transition: var(--transition);
-            background: rgba(5, 5, 5, 0.8);
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
-        }
-
-        .logo {
-            font-family: var(--font-heading);
-            font-size: 2rem;
+        .price {
             font-weight: 600;
-            letter-spacing: 3px;
-            color: var(--color-white);
+            margin-top: 8px;
+            font-size: 1rem;
         }
 
-        .nav-links {
-            display: flex;
-            gap: 30px;
-        }
-
-        .nav-links a {
+        .old-price {
+            text-decoration: line-through;
+            color: #999;
+            font-weight: 400;
+            margin-right: 5px;
             font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            transition: var(--transition);
         }
 
-        .nav-links a:hover { color: var(--color-gold); }
-
-        .header-icons {
-            display: flex;
-            gap: 20px;
-            font-size: 1.1rem;
-        }
-
-        .menu-toggle { display: none; cursor: pointer; }
-
-        /* --- HERO SECTION --- */
-        .hero {
-            height: 100vh;
-            background: linear-gradient(rgba(0,0,0,0.3), rgba(42, 4, 4, 0.6)), url('https://images.unsplash.com/photo-1599643478518-17488fbbcd75?q=80&w=2574&auto=format&fit=crop');
-            background-size: cover;
-            background-position: center;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 0 20px;
-        }
-
-        .hero h1 {
-            font-size: 5rem;
-            margin-bottom: 10px;
-            animation: fadeInDown 1.5s ease;
-        }
-
-        .hero p {
-            font-family: var(--font-heading);
-            font-style: italic;
-            font-size: 1.5rem;
-            margin-bottom: 40px;
-            color: var(--color-gold-light);
-            animation: fadeInUp 1.5s ease;
-        }
-
-        /* --- SECTIONS GENERAL --- */
-        section {
-            padding: 80px 5%;
-        }
-
-        .section-title {
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-            text-align: center;
-        }
-
-        .section-subtitle {
-            text-align: center;
-            color: var(--color-gold);
-            font-family: var(--font-heading);
-            font-style: italic;
-            margin-bottom: 60px;
-        }
-
-        /* --- FEATURED COLLECTIONS --- */
-        .collections {
-            background-color: var(--color-dark);
-        }
-
-        .collection-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-        }
-
-        .collection-item {
-            position: relative;
-            height: 400px;
-            overflow: hidden;
+        /* Elegant Button */
+        .add-btn {
+            width: 100%;
+            background: var(--deep-burgundy);
+            color: var(--luxury-gold);
+            border: 1px solid var(--luxury-gold);
+            padding: 12px;
+            margin-top: 15px;
             cursor: pointer;
+            font-weight: 600;
+            letter-spacing: 2px;
+            font-size: 0.7rem;
+            transition: 0.3s;
         }
 
-        .collection-item img {
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.6s ease;
+        .add-btn:hover {
+            background: var(--luxury-gold);
+            color: var(--deep-burgundy);
         }
 
-        .collection-item:hover img {
-            transform: scale(1.1);
+        @media (min-width: 768px) {
+            .grid { grid-template-columns: repeat(4, 1fr); }
         }
+    </style>
+</head>
+<body>
 
-        .collection-overlay {
-            position: absolute;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0,0,0,0.4);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            transition: var(--transition);
-        }
+    <div class="promo-bar">ELEVATED AURA COLLECTION NOW LIVE | FREE LUXURY PACKAGING</div>
 
-        .collection-item:hover .collection-overlay {
-            background: rgba(42, 4, 4, 0.3);
-        }
+    <header>
+        <img src="logo.png" alt="AZÉRAH Logo" class="brand-logo">
+    </header>
 
-        .collection-name {
-            font-size: 1.8rem;
-            border-bottom: 1px solid var(--color-gold);
-            padding-bottom: 5px;
-        }
+    <div class="hero">
+        <p>Introducing</p>
+        <h2>ELEVATED AURA</h2>
+        <p>Timeless Craftsmanship. Modern Sophistication.</p>
+    </div>
 
-        /* --- ABOUT US --- */
-        .about-section {
-            background-color: var(--color-burgundy);
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 50px;
-        }
+    <div class="ethos">
+        <div class="ethos-item"><strong>18K PVD GOLD</strong>Waterproof</div>
+        <div class="ethos-item"><strong>ANTI-TARNISH</strong>Lifetime Shine</div>
+        <div class="ethos-item"><strong>HYPOALLERGENIC</strong>Nickel Free</div>
+    </div>
 
-        .about-img, .about-text {
-            flex: 1 1 400px;
-        }
+    <div class="container">
+        <div class="grid">
+            
+            <div class="product-card">
+                <div class="img-container">
+                    <span class="badge">Bestseller</span>
+                    <img src="https://via.placeholder.com/600x600/2d0a0e/d4af37?text=Necklace" alt="Jewelry">
+                </div>
+                <div class="product-info">
+                    <h3>The Celestial Ring</h3>
+                    <p class="price"><span class="old-price">₹1,499</span>₹785.00</p>
+                    <button class="add-btn">QUICK ADD</button>
+                </div>
+            </div>
 
-        .about-text h2 {
-            font-size: 2.5rem;
-            margin-bottom: 20px;
-        }
+            <div class="product-card">
+                <div class="img-container">
+                    <img src="https://via.placeholder.com/600x600/2d0a0e/d4af37?text=Bracelet" alt="Jewelry">
+                </div>
+                <div class="product-info">
+                    <h3>Aura Studded Bangle</h3>
+                    <p class="price">₹1,139.00</p>
+                    <button class="add-btn">QUICK ADD</button>
+                </div>
+            </div>
 
-        .about-text p {
-            color: #e0e0e0;
-            margin-bottom: 20px;
-            font-weight: 300;
-        }
+        </div>
+    </div>
 
-        /* --- WHY CHOOSE US --- */
-        .features {
-            background-color: var(--color-black);
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 40px;
-            text-align: center;
-        }
-
-        .feature-box i {
-            font-size: 2rem;
-            color: var(--color-gold);
-            margin-bottom: 20px;
-        }
-
-        .feature-box h3 {
-            font-size: 1.2rem;
-            margin-bottom: 15px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .feature-box p {
-            color: var(--color-grey);
-            font-size: 0.9rem;
-        }
-
-        /* --- TESTIMONIALS --- */
-        .testimonials {
-            background-color: var(--color-dark);
-        }
-
-        .testimonial-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-        }
-
-        .testimonial-card {
-            background: var(--color-black);
-            padding: 40px;
-            border: 1px solid #222;
-            text-align: center;
-        }
-
-        .stars { color: var(--color-gold); margin-bottom: 15px; }
-        
-        .testimonial-text {
-            font-family: var(--font-heading);
-            font-style: italic;
-            font-size: 1.1rem;
-            margin-bottom: 20px;
-        }
-
-        .client-name {
-            font-weight: 500;
-            text-transform: uppercase;
-            font-size: 0.8rem;
-            letter-spacing: 1px;
-        }
-
-        /* --- INSTAGRAM --- */
-        .insta-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 10px;
-        }
-
-        .insta-item {
-            height: 300px;
-            overflow: hidden;
-            position: relative;
-        }
-
-        .insta-item img {
-            height: 100%;
-            object-fit: cover;
-            transition: var(--transition);
-        }
-
-        .insta-overlay {
-            position: absolute;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(212, 175, 55, 0.8);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            opacity: 0;
-            transition: var(--transition);
-        }
-
-        .insta-item:hover .insta-overlay { opacity: 1; }
-        .insta-item:hover img { transform: scale(1.1); }
-
-        /* --- FOOTER --- */
-        footer {
-            background-color: #000;
-            padding: 80px 5% 30px;
-            border-top: 1px solid #222;
-        }
-
-        .footer-content {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 40px;
-            margin-bottom: 50px;
-        }
-
-        .footer-col h4 {
-            color: var(--color-gold);
-            margin-bottom: 25px;
-            font-size: 1.2rem;
-        }
-
-        .footer-col ul li { margin-bottom: 15px; }
-        .footer-col ul li a { color: var(--color-grey); font-size: 0.9rem; transition: var(--transition); }
-        .footer-col ul li a:hover { color: var(--color-white); padding-left: 5px; }
-
-        .social-links a {
-            display: inline-block;
-            width: 40px; height: 40px;
-            border: 1px solid #333;
-            border-radius: 50%;
-            text-align: center;
-            line-height: 40px;
-            margin-right: 10px;
-            transition: var(--transition);
-        }
-
-        .social-links a:hover { background: var(--color-gold); border-color: var(--color-gold); color: #000; }
-
-        .copyright {
-            text-align: center;
-            padding-top: 30px;
-            border-top: 1px solid #111;
-            color: #555;
-            font-size: 0.8rem;
-        }
-
-        /* --- ANIMATIONS --- */
-        @keyframes fadeInDown {
-            from { opacity: 0; transform: translateY(-30px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(30px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        .reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 0.8s ease;
-        }
-
-        .reveal.active {
-            opacity: 1;
-            transform: translateY
-
-
-
+</body>
+</html>
